@@ -8,12 +8,12 @@ Automatický proces ověřování začíná vždy detekcí stavových kódů. St
 Podrobný popis stavových kódů: https://en.wikipedia.org/wiki/List_of_HTTP_status_codes (živý web) http://crawler.archive.org/articles/user_manual/glossary.html (kódy Heritrixu).
 Workflow pracuje s dvěma skupinami stavových kódů, přičemž každá skupina podléhá jinému scénáři.  Do první skupiny patří stavové kódy 4xx, 5xx a kódy Heritrixu, do druhé stavové kódy 2xx, 3xx a 1xx. Podle toho, do které skupiny stavový kód patří, se odvíjí další kroky. Abychom předešli situacím, kdy se na webu děje údržba, či má výpadek, stanovili jsme rozhodovací limit  porovnání třech záchytů stavových kódů po sobě.
 
-## První skupina (stavové kódy 4xx, 5xx + chybové kódy Heritrixu)
+### První skupina (stavové kódy 4xx, 5xx + chybové kódy Heritrixu)
 
 * Pokud aplikace hlásí hlásí stejný kód při třech dotazech za sebou, přiřadí webu stav mrtvý web, zaznamená chybový kód a datum zjištění zániku webu. 
 * Pokud aplikace při třech po sobě jdoucích dotazech zaznamená rozdílné údaje, předloží je uživateli k manuální kontrole.
 
-## Druhá skupina (stavové kódy 2xx, 3xx, 1xx)
+### Druhá skupina (stavové kódy 2xx, 3xx, 1xx)
 Aplikace zaznamená počet přesměrování a srovnává obsahová metadata - metadata získaná při sklizni a metadata získaná z databáze [whois](https://www.nic.cz/whois/), která slouží k evidenci údajů o majitelích internetových domén a IP adres, dle tzv. indexu mrtvosti. 
  
  
