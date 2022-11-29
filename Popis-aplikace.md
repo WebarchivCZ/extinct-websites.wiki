@@ -2,6 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/62152053/204594070-a69f8a71-e396-4af5-87bc-6411a8197e73.png)
 
+
 Do aplikace Extinct Websites jsou vkládány zdroje – webové adresy ke kontrole. Výsledky jsou založené na průběžném zachycování stavových kódů, případně metadat a jejich porovnávání v čase. Na základě rozdílů mezi porovnávanými údaji jsou určeny další kroky – zdroj je ve výsledku označen za živý (stavové kódy ani metadata se nemění, lze tedy předpokládat, že stále existuje na živém webu a obsah zůstává stejný), za mrtvý (opakující se stavový kód indikuje, že zdroj nenese žádný obsah) nebo je předložen k manuální kontrole kurátorovi (změnil se obsah, vydavatel nebo nelze jednoznačně určit důvod změny stavových kódů, příp. metadat). K porovnávání dochází na základě informací získaných při sklizni živých webů, a to od prvního vložení zdroje do aplikace (skript WebBeat) nebo porovnáváním údajů z logů webů sklizených v minulosti (skript Logparser). 
 
 Automatický proces ověřování začíná vždy detekcí stavových kódů. Stavový kód, který je součástí hlavičky odpovědi serveru na požadavek, upřesňuje, jak byla odpověď serverem zpracována – jestli byl vyřízen kladně, záporně, nebo zda došlo k chybě. Aplikace detekuje šest typů stavových kódů: 1xx (Informational response), 2xx (Successful), 3xx (Redirection), 4xx (Client Error), 5xx (Server Error) a tzv. kódy Heritrixu, což jsou kódy vypovídající o chybách sklízení webu pomocí crawleru Heritrix.
@@ -33,8 +34,6 @@ Page data – ostatní | 5 | (maximální scóre – procentuálně)
 Whois | 5 | (přírůstek za každou rozdílnou hodnotu)
 
 </div><p dir="ltr" style="line-height:1.5;text-align: justify;background-color:#ffffff;margin-top:18pt;margin-bottom:12pt;">&nbsp;</p></b><br class="Apple-interchange-newline">
- 
-
  
  
 * Pokud web získá dle indexu mrtvosti 0-50% je označen stavem „živý web“
