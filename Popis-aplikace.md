@@ -18,6 +18,7 @@ Workflow pracuje s dvěma skupinami stavových kódů, přičemž každá skupin
 
 ### 2. skupina 
 (stavové kódy 2xx, 3xx, 1xx)
+
 Aplikace zaznamená počet přesměrování a srovnává obsahová metadata - metadata získaná při sklizni a metadata získaná z databáze [whois](https://www.nic.cz/whois/), která slouží k evidenci údajů o majitelích internetových domén a IP adres, dle tzv. indexu mrtvosti. 
  
  
