@@ -1,6 +1,7 @@
 ## Workflow
 
-![image](https://user-images.githubusercontent.com/62152053/204594070-a69f8a71-e396-4af5-87bc-6411a8197e73.png)
+![image](https://user-images.githubusercontent.com/62152053/204602276-1c653455-47d9-4af9-9773-00b784000916.png)
+
 
 
 Do aplikace Extinct Websites jsou vkládány zdroje – webové adresy ke kontrole. Výsledky jsou založené na průběžném zachycování stavových kódů, případně metadat a jejich porovnávání v čase. Na základě rozdílů mezi porovnávanými údaji jsou určeny další kroky – zdroj je ve výsledku označen za živý (stavové kódy ani metadata se nemění, lze tedy předpokládat, že stále existuje na živém webu a obsah zůstává stejný), za mrtvý (opakující se stavový kód indikuje, že zdroj nenese žádný obsah) nebo je předložen k manuální kontrole kurátorovi (změnil se obsah, vydavatel nebo nelze jednoznačně určit důvod změny stavových kódů, příp. metadat). K porovnávání dochází na základě informací získaných při sklizni živých webů, a to od prvního vložení zdroje do aplikace (skript WebBeat) nebo porovnáváním údajů z logů webů sklizených v minulosti (skript Logparser). 
