@@ -37,9 +37,9 @@ Whois | 5 | (přírůstek za každou rozdílnou hodnotu)
 </div><p dir="ltr" style="line-height:1.5;text-align: justify;background-color:#ffffff;margin-top:18pt;margin-bottom:12pt;">&nbsp;</p></b><br class="Apple-interchange-newline">
  
  
-* Pokud web získá dle indexu mrtvosti 0-50% je označen stavem „živý web“
-* Pokud web získá dle indexu mrtvosti více než 50% je označen stavem „ke kontrole”
-* Pokud web získá dle indexu mrtvosti více než 100% je označen stavem „mrtvý web“
+* Pokud web získá dle indexu mrtvosti 0-50 je označen stavem „živý web“
+* Pokud web získá dle indexu mrtvosti více než 50 je označen stavem „ke kontrole”
+* Pokud web získá dle indexu mrtvosti více než 100 je označen stavem „mrtvý web“
 * Pokud nejsou k dispozici žádná metadata, je zdroj uložen jako živý, ale je zaznačeno nedostupnost metadat.
  
  
