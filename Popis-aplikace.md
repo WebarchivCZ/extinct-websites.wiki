@@ -17,43 +17,32 @@ Workflow pracuje s dvěma skupinami stavových kódů, přičemž každá skupin
 Aplikace zaznamená počet přesměrování a srovnává obsahová metadata - metadata získaná při sklizni a metadata získaná z databáze [whois](https://www.nic.cz/whois/), která slouží k evidenci údajů o majitelích internetových domén a IP adres, dle tzv. indexu mrtvosti. 
  
  
-Index mrtvosti
- 
-Přesměrování na jinou doménu
-50
- 
-Každé přesměrování
-5
-(přírůstek za každou rozdílnou hodnotu)
-Page data – H1
-70
-(maximální scóre – procentuálně)
-Page data – H2
-60
-(maximální scóre – procentuálně)
-Page data – autor
-40
-(maximální scóre – procentuálně)
-Page data – popisek
-20
-(maximální scóre – procentuálně)
-Page data – klíčová slova
-30
-(maximální scóre – procentuálně)
-Page data – ostatní
-5
-(maximální scóre – procentuálně)
-Whois
-5
-(přírůstek za každou rozdílnou hodnotu)
+
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-3a94c874-7fff-ed51-f478-fd1cfe23388e"><p dir="ltr" style="line-height:1.5;text-align: justify;background-color:#ffffff;margin-top:0pt;margin-bottom:12pt;padding:6pt 0pt 0pt 0pt;"></p><div dir="ltr" style="margin-left:0pt;" align="left">
+
+  | Index mrtvosti |  
+-- | -- | --
+Přesměrování na jinou doménu | 50 |  
+Každé přesměrování | 5 | (přírůstek za každou rozdílnou hodnotu)
+Page data – H1 | 70 | (maximální scóre – procentuálně)
+Page data – H2 | 60 | (maximální scóre – procentuálně)
+Page data – autor | 40 | (maximální scóre – procentuálně)
+Page data – popisek | 20 | (maximální scóre – procentuálně)
+Page data – klíčová slova | 30 | (maximální scóre – procentuálně)
+Page data – ostatní | 5 | (maximální scóre – procentuálně)
+Whois | 5 | (přírůstek za každou rozdílnou hodnotu)
+
+</div><p dir="ltr" style="line-height:1.5;text-align: justify;background-color:#ffffff;margin-top:18pt;margin-bottom:12pt;">&nbsp;</p></b><br class="Apple-interchange-newline">
  
 
  
  
-Pokud web získá dle indexu mrtvosti 0-50% je označen stavem „živý web“
-Pokud web získá dle indexu mrtvosti více než 50% je označen stavem „ke kontrole”
-Pokud web získá dle indexu mrtvosti více než 100% je označen stavem „mrtvý web“
-Pokud nejsou k dispozici žádná metadata, je zdroj uložen jako živý, ale je zaznačeno nedostupnost metadat.
+* Pokud web získá dle indexu mrtvosti 0-50% je označen stavem „živý web“
+* Pokud web získá dle indexu mrtvosti více než 50% je označen stavem „ke kontrole”
+* Pokud web získá dle indexu mrtvosti více než 100% je označen stavem „mrtvý web“
+* Pokud nejsou k dispozici žádná metadata, je zdroj uložen jako živý, ale je zaznačeno nedostupnost metadat.
  
  
+
+
 Cílem aplikace je pomoci kurátorům zefektivnit dohled nad sklizenými zdroji, zaznamenávat změny stavových kódu a metadat, které by mohly indikovat změny obsahu webu a vytipované zdroje předložit ke kontrole. Tam, kde manuální kontrola není potřeba, získají zdroje stav automaticky. Doposud byla kontrola možná pouze na základě manuální činnosti kurátora, přičemž při velkém objemu dat, která jsou velmi nestabilní, ji lze provádět jen velmi omezeně. V proměnlivém online prostředí webové stránky nejen zanikají, mohou být také po čase znovu obnoveny, ať už se stejným nebo zcela jiným obsahem. Dostupnost webů ovlivňuje mnoho specifických faktorů, k nimž patří například i různé dočasné technické problémy, které mohou výsledky do jisté míry zkreslovat (server error apod.). V řadě případů je proto nezbytné zhodnocení stavu webu kurátorem. Scénáře mohou být na základě uživatelské zkušenosti dále precizovány.
