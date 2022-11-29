@@ -46,3 +46,8 @@ Whois | 5 | (přírůstek za každou rozdílnou hodnotu)
 
 
 Cílem aplikace je pomoci kurátorům zefektivnit dohled nad sklizenými zdroji, zaznamenávat změny stavových kódu a metadat, které by mohly indikovat změny obsahu webu a vytipované zdroje předložit ke kontrole. Tam, kde manuální kontrola není potřeba, získají zdroje stav automaticky. Doposud byla kontrola možná pouze na základě manuální činnosti kurátora, přičemž při velkém objemu dat, která jsou velmi nestabilní, ji lze provádět jen velmi omezeně. V proměnlivém online prostředí webové stránky nejen zanikají, mohou být také po čase znovu obnoveny, ať už se stejným nebo zcela jiným obsahem. Dostupnost webů ovlivňuje mnoho specifických faktorů, k nimž patří například i různé dočasné technické problémy, které mohou výsledky do jisté míry zkreslovat (server error apod.). V řadě případů je proto nezbytné zhodnocení stavu webu kurátorem. Scénáře mohou být na základě uživatelské zkušenosti dále precizovány.
+
+
+## Uživatelské rozhraní
+
+Rozhraní umožňuje kurátorům používat aplikaci (spouštět automatické procesy ověřování stavových kódů a metadat, organizovat vložené zdroje) a interpretovat výsledky kontroly. Zahrnuje řadu filtrů, které práci s aplikací usnadňují. 
