@@ -19,13 +19,13 @@ Workflow pracuje s dvěma skupinami stavových kódů, přičemž každá skupin
 ### 2. skupina 
 (stavové kódy 2xx, 3xx, 1xx)
 
-Aplikace zaznamená počet přesměrování a srovnává obsahová metadata - metadata získaná při sklizni a metadata získaná z databáze [whois](https://www.nic.cz/whois/), která slouží k evidenci údajů o majitelích internetových domén a IP adres, dle tzv. indexu mrtvosti. 
+Aplikace zaznamená počet přesměrování a srovnává obsahová metadata - metadata získaná při sklizni a metadata získaná z databáze [whois](https://www.nic.cz/whois/), která slouží k evidenci údajů o majitelích internetových domén a IP adres, dle tzv. indexu úmrtí. 
  
  
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-3a94c874-7fff-ed51-f478-fd1cfe23388e"><p dir="ltr" style="line-height:1.5;text-align: justify;background-color:#ffffff;margin-top:0pt;margin-bottom:12pt;padding:6pt 0pt 0pt 0pt;"></p><div dir="ltr" style="margin-left:0pt;" align="left">
 
-  | Index mrtvosti |  
+  | Index úmrtí |  
 -- | -- | --
 Přesměrování na jinou doménu | 50 |  
 Každé přesměrování | 5 | (přírůstek za každou rozdílnou hodnotu)
@@ -40,9 +40,9 @@ Whois | 5 | (přírůstek za každou rozdílnou hodnotu)
 </div><p dir="ltr" style="line-height:1.5;text-align: justify;background-color:#ffffff;margin-top:18pt;margin-bottom:12pt;">&nbsp;</p></b><br class="Apple-interchange-newline">
  
  
-* Pokud web získá dle indexu mrtvosti 0-50 je označen stavem „živý web“
-* Pokud web získá dle indexu mrtvosti více než 50 je označen stavem „ke kontrole”
-* Pokud web získá dle indexu mrtvosti více než 100 je označen stavem „mrtvý web“
+* Pokud web získá dle indexu úmrtí 0-50 je označen stavem „živý web“
+* Pokud web získá dle indexu úmrtí více než 50 je označen stavem „ke kontrole”
+* Pokud web získá dle indexu úmrtí více než 100 je označen stavem „mrtvý web“
 * Pokud nejsou k dispozici žádná metadata, je zdroj uložen jako živý, ale je zaznačeno nedostupnost metadat.
  
  
