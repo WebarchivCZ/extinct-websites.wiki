@@ -61,7 +61,7 @@ Rozhraní umožňuje kurátorům používat aplikaci (spouštět automatické pr
 
 
 
-### Kategorie 
+**Kategorie** 
 
 V horní části rozhraní jsou umístěny kategorie, do nichž uživatelé aplikace mohou zdroje přiřazovat - na základě typu zdrojů (např. blogy), tématu atd. Kategorie Vše zahrnuje všechny weby, které jsou do aplikace vloženy.
 Horní lišta
@@ -160,7 +160,7 @@ Stiskem tlačítka Ověřit kurátor manuálně spouští proces ověřování z
 
 > * **Označit za mrtvé/živé** – zvolený web lze označit za živý nebo mrtvý
 
-* **Zobrazit data jako JSON** – funkce umožňuje export dat v strojově čitelném formátu JSON. Do JSONu jsou převedena vždy data zdrojů vylisovaných na stránce pomocí různých filtrů
+* **Zobrazit data jako JSON** – funkce umožňuje export dat v strojově čitelném formátu JSON. Do JSONu jsou převedena vždy data zdrojů vylistovaných na stránce pomocí různých filtrů
 
 ## Definice pojmů
 
