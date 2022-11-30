@@ -79,7 +79,7 @@ V horní liště tabulky se nalézá pět polí:
 * číselná osa vpravo – umožňuje listování tabulkou
 
 
-### Info
+**Info**
 
 <img width="122" alt="Snímek obrazovky 2022-11-30 v 14 56 58" src="https://user-images.githubusercontent.com/62152053/204816804-002676a1-d73c-464c-9bb1-1ae33edf5824.png">
 
@@ -115,15 +115,15 @@ existují tři stavy zdrojů:
 
 <img width="95" alt="Snímek obrazovky 2022-11-30 v 15 14 09" src="https://user-images.githubusercontent.com/62152053/204818876-02b48b6a-1084-4de7-8026-7b33a8d77a46.png">
 
-Živý web - web, který aplikace nebo kurátor identifikuje jako „živý“, obsah webu se nezměnil
+**Živý web** - web, který aplikace nebo kurátor identifikuje jako „živý“, obsah webu se nezměnil
 
 <img width="108" alt="Snímek obrazovky 2022-11-30 v 15 14 57" src="https://user-images.githubusercontent.com/62152053/204819024-e455235c-4ea5-4ea7-bb6a-1544b5630a94.png">
 
-Mrtvý web - web, který aplikace nebo kurátor identifikuje jako „mrtvý“, bez obsahu
+**Mrtvý web** - web, který aplikace nebo kurátor identifikuje jako „mrtvý“, bez obsahu
 
 <img width="126" alt="Snímek obrazovky 2022-11-30 v 15 14 23" src="https://user-images.githubusercontent.com/62152053/204819002-2491f56d-9b0a-4026-a42e-c28a3f382140.png">
 
-Ke kontrole - web, které aplikace předloží na základě automatizovaných procesů k manuální kontrole
+**Ke kontrole** - web, které aplikace předloží na základě automatizovaných procesů k manuální kontrole
 
 Po umístění kurzoru na ikonu lze web označit za mrtvý nebo za živý (Označení mrtvého webu)
 
