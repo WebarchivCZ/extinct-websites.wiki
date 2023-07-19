@@ -1,4 +1,4 @@
-Při dotazování API http://url-aplikace**/api/v2/** lze využít následující parametry:
+Při dotazování API http://url-aplikace/api/v2/ lze využít následující parametry:
 
 * **kat** - zobrazí URL pouze ze zadané kategorie
 * **search** - lze zadat text, který obsahuje hledaná doména
