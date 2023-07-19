@@ -5,7 +5,8 @@ Ve skriptu lze nakonfigurovat proměnné:
 * source - Adresa API ze které se čerpají importované adresy
 
 
--
+
+--
 
 Pomocí crona lze takto nastavit např. měsíční sklízení z Whitelistu seederu:
 ```
