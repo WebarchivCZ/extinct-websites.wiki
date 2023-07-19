@@ -19,6 +19,6 @@ Při dotazování API http://url-aplikace/api/v2/ lze využít následující pa
 
 Např. 
 ```
-/api/v2/page=0&limit=15&kat=whitelist&search=.cz&filter=dead&dateFrom=2022-09-01&dateTo=2023-06-30
+/api/v2/?page=0&limit=15&kat=whitelist&search=.cz&filter=dead&dateFrom=2022-09-01&dateTo=2023-06-30
 ```
 Zobrazí maximálně _15_ záznamů z kategorie _whitelist_ s _cz_ koncovkou, které jsou označené jako mrtvé v období od _2022-09-01_ do _2023-06-30_
