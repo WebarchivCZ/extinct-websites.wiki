@@ -13,6 +13,10 @@ Při dotazování API http://url-aplikace/api/v2/ lze využít následující pa
 * **type** - omezí zobrazení údajů (umožňuje rychlejší načítání dat):
    * **app** - nezobrazuje data - harvest_metadata, seeds_report whois, page_data
    * **url** - pouze seznam URL adres
+* **order** - možnost řazení dat - možné parametry:
+   * **url**
+   * **url**
+   * **url**
 
 
 --
